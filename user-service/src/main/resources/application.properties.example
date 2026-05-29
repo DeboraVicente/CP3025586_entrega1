@@ -9,5 +9,5 @@ spring.jpa.show-sql=true
 spring.jpa.properties.hibernate.format_sql=true
 spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.MySQLDialect
 
-jwt.secret=3d6f1e8a2b9c4d7e0f5a3b8c1d4e7f2a9b6c3d0e5f8a1b4c7d2e9f0a3b6c9d2
+jwt.secret=GERE_UMA_CHAVE_SECRETA_DE_64_CHARS_AQUI
 jwt.expiration=3600000

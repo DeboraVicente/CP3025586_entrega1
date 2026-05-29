@@ -33,9 +33,6 @@ cp user-service/src/main/resources/application.properties.example \
 cp email-service/src/main/resources/application.properties.example \
    email-service/src/main/resources/application.properties
 ```
-
-> **Atenção:** `application.properties` está no `.gitignore` e nunca deve ser commitado.
-
 ## Como executar
 
 Abra dois terminais e rode cada serviço separadamente:
@@ -115,11 +112,3 @@ entrega1_CP3025586/
 ├── create-databases.sql        # Script de criação dos bancos
 └── README.md
 ```
-
-## Critérios de aceite (Etapa 1)
-
-- [x] User Service sobe sem erros e conecta ao banco `ms_user`
-- [x] `POST /users` cria registro nas tabelas `users` e `roles`
-- [x] `POST /users/login` retorna token JWT válido
-- [x] Email Service sobe na porta 8082 sem erros
-- [x] Código commitado com tag `entrega1`

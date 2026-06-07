@@ -31,6 +31,7 @@ public class SecurityConfiguration {
                 .sessionManagement(session -> session.sessionCreationPolicy(SessionCreationPolicy.STATELESS))
                 .authorizeHttpRequests(auth -> auth
                         .requestMatchers("/users", "/users/login").permitAll()
+                        .requestMatchers("/auth/request-code", "/auth/verify-code").permitAll()
                         .requestMatchers("/users/test/customer").hasRole("CUSTOMER")
                         .requestMatchers("/users/test/admin").hasRole("ADMIN")
                         .anyRequest().authenticated()
